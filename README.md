@@ -1,17 +1,20 @@
-<h1>[TOSEM 2025] FairGenerate: Enhancing Fairness Through Synthetic Data Generation and Two-Fold Biased Labels Removal </h1>  This work introduces a novel preprocessing method, 'FairGenerate' , designed to address imbalanced data and biased labels in training datasets.
+# [ACM TOSEM 2025] FairGenerate: Enhancing Fairness Through Synthetic Data Generation and Two-Fold Biased Labels Removal
 
------------------------------------------------------
-<h2> Code </h2>
+This work introduces **FairGenerate**, a preprocessing method designed to improve fairness in machine learning by addressing imbalanced data distributions and mitigating biased labels in training datasets through synthetic data generation and situation testing.
 
-The file **FairGenerate.ipynb** contains the complete implementation of the FairGenerate method, covering all three stages along with the evaluation steps.
+---
 
------------------------------------------------------
+## Code
 
+The file **FairGenerate.ipynb** contains the complete implementation of the FairGenerate method, covering all three stages of the proposed approach, along with the corresponding evaluation procedures.
 
+---
 
-## 📄 Citation
+## Citation
 
-If you use this work, please cite our TOSEM 2025 paper:
+If you use this work, please cite our TOSEM paper:
+
+```bibtex
 @article{joshi2025fairgenerate,
   title={FairGenerate: Enhancing Fairness Through Synthetic Data Generation and Two-Fold Biased Labels Removal},
   author={Joshi, Hem Chandra and Kumar, Sandeep},
@@ -22,3 +25,4 @@ If you use this work, please cite our TOSEM 2025 paper:
   year={2025},
   publisher={ACM, New York, NY}
 }
+```
