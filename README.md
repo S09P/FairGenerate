@@ -14,17 +14,14 @@ The file **FairGenerate.ipynb** contains the complete implementation of the Fair
 If you use this work, please cite our TOSEM 2025 paper:
 
 ```bibtex
-@article{10.1145/3730579,
-author = {Joshi, Hem Chandra and Kumar, Sandeep},
-title = {FairGenerate: Enhancing Fairness Through Synthetic Data Generation and Two-Fold Biased Labels Removal},
-year = {2025},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-issn = {1049-331X},
-url = {https://doi.org/10.1145/3730579},
-doi = {10.1145/3730579},
-note = {Just Accepted},
-journal = {ACM Trans. Softw. Eng. Methodol.},
-month = apr,
-keywords = {ML software, Software fairness, Bias mitigation, Imbalanced Data, Biased Labels}
+@article{joshi2025fairgenerate,
+  title={FairGenerate: Enhancing Fairness Through Synthetic Data Generation and Two-Fold Biased Labels Removal},
+  author={Joshi, Hem Chandra and Kumar, Sandeep},
+  journal={ACM Transactions on Software Engineering and Methodology},
+  volume={35},
+  number={1},
+  pages={1--42},
+  year={2025},
+  publisher={ACM, New York, NY}
+}re fairness, Bias mitigation, Imbalanced Data, Biased Labels}
 }
